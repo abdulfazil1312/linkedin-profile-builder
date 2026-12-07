@@ -4,7 +4,7 @@
   "version": "0.1.0",
   "description": "Builds and reviews LinkedIn profiles for junior developers and CS students: writes the headline, About, experience, projects and skills sections from a resume or profile PDF, and turns projects into LinkedIn posts. Copy-paste ready; never logs in to LinkedIn.",
   "author": {
-    "name": "Abdul"
+    "name": "Abdul Fazil"
   },
   "homepage": "https://github.com/abdulfazil1312/linkedin-profile-builder",
   "repository": "https://github.com/abdulfazil1312/linkedin-profile-builder",
