@@ -58,7 +58,8 @@ claude --plugin-dir ./linkedin-profile-builder
 ## Privacy
 
 Your resume and profile stay in your Claude conversation. The plugin has no
-servers, no connectors and no tracking.
+servers, no connectors and no tracking. See the [Privacy Policy](PRIVACY.md)
+for details.
 
 ## License
 
