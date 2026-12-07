@@ -1,4 +1,8 @@
-# LinkedIn Profile Builder
+# LinkedIn Profile Builder by Abdul Fazil
+
+> **Unofficial.** This is an independent, community-made plugin by Abdul Fazil.
+> It is not made, endorsed or sponsored by LinkedIn Corporation. LinkedIn is a
+> trademark of LinkedIn Corporation.
 
 A Claude plugin that helps **junior developers and computer science students**
 build a LinkedIn profile that recruiters actually find, and turn their projects
