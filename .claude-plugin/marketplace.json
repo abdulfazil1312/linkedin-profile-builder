@@ -1,0 +1,13 @@
+{
+  "name": "abdulfazil-plugins",
+  "description": "Claude plugins for junior developers and CS students. Includes LinkedIn Profile Builder, which builds and reviews LinkedIn profiles.",
+  "owner": {
+    "name": "Abdul"
+  },
+  "plugins": [
+    {
+      "name": "linkedin-profile-builder",
+      "source": "./"
+    }
+  ]
+}
